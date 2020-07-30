@@ -7,3 +7,5 @@ This module supports all extraction, transformation, and loading operations. Any
 ## SmiteBuilds
 This module contains the code necessary for transforming sklearn models into the builds presented to the user.
 
+## Bot
+This module contains the code for supporting the primary use case through a Discord Bot.
